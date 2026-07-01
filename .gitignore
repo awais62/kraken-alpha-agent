@@ -1,0 +1,65 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data
+data/*.sqlite
+data/*.sqlite-*
+data/*.jsonl
+data/*.json
+data/*.csv
+data/*.md
+data/ohlc_cache/
+data/external_cache/
+data/optuna_crypto_results.json
+data/walk_forward_with_signals_results.json
+!data/.gitkeep
+
+# Build artefacts
+export/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Runtime logs
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local working scripts (PowerShell/bash one-shots, audit dumps, manual
+# rescue scripts that stay on the operator's workstation and the VPS).
+# Restricted to the repo root so they never sneak into git status without
+# masking ``.cursor/`` or any source tree entry.
+/.*.sh
+/.*.py
+/paper_run_report*.md
+/start_shadow_futures.sh
+/summarize_decisions.py
+/trades.jsonl
+
+# Next.js / web frontend
+web/.next/
+web/node_modules/
+web/out/
+web/.vercel/
+web/next-env.d.ts
